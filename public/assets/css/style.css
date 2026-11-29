@@ -220,13 +220,18 @@ nav a.botao {
 .heroBotao:hover {
     box-shadow: 0 6px 15px rgba(0, 0, 0, 100);
 }
- 
+
+/* SEÇÕES
+   Grid de duas colunas: as duas linhas (texto e foto) sempre têm a mesma altura,
+   e essa altura cresce conforme o texto, em vez de ser fixa. */
 .secao {
-    display: flex;
+    display: grid;
+    grid-template-columns: 40% 40%;
     justify-content: center;
-    align-items: center;
+    align-content: center;
     width: 100%;
     min-height: 100vh;
+    padding: 90px 0 40px; /* 60px da navbar fixa + respiro */
     border-top: 4px solid #B8893B
 }
  
@@ -241,9 +246,7 @@ nav a.botao {
 }
  
 .painel {
-    width: 40%;
-    height: 500px;
-    margin-left: -25px;
+    min-height: 500px; /* antes: height: 500px (fixo, e o texto vazava) */
 }
  
 .painelEsquerdo {
@@ -286,8 +289,8 @@ nav a.botao {
 .painelInternoIniciacao {
     display: flex;
     flex-direction: column;
+    flex: 1; /* ocupa o espaço restante do card (antes: height: 85%) */
     width: 96%;
-    height: 85%;
     padding: 14px;
     border: #B8893B 3px;
     border-style: solid;
@@ -299,8 +302,8 @@ nav a.botao {
 .painelInternoMaturidade {
     display: flex;
     flex-direction: column;
+    flex: 1; /* ocupa o espaço restante do card (antes: height: 85%) */
     width: 96%;
-    height: 85%;
     padding: 14px;
     border: #1F3A5F 3px;
     border-style: solid;
@@ -326,6 +329,7 @@ nav a.botao {
     padding: 8px;
     color: #2B2724;
     line-height: 1.3;
+    overflow-wrap: break-word;
 }
 
 .painelTextoContatos {
@@ -334,6 +338,7 @@ nav a.botao {
     padding: 8px;
     color: #111;
     line-height: 1.3;
+    overflow-wrap: break-word;
 }
  
 .painelDireito {
@@ -349,7 +354,10 @@ nav a.botao {
     z-index: 1;
 }
  
+/* A foto preenche o card sem influenciar a altura dele */
 .painelMidia {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -393,14 +401,13 @@ nav a.botao {
     filter: brightness(0.85);
 }
 
-.secaoInvertida {
-    flex-direction: row-reverse;
-}
-
+/* Seções invertidas: foto à esquerda, texto à direita */
 .secaoInvertida .painelEsquerdo {
+    order: 2;
     border-radius: 0 12px 12px 0;
 }
 
 .secaoInvertida .painelDireito {
+    order: 1;
     border-radius: 12px 0 0 12px;
 }
