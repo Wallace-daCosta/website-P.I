@@ -365,6 +365,28 @@ nav a.botao {
     filter: brightness(0.85);
 }
 
+/* BARRA GUIA */
+
+.anseiosClaros__barraGuia {
+    height: 35px;
+    margin-top: auto;
+    background-color: #1F3A5F;
+}
+
+.anseiosClaros__barraGuia a {
+    text-decoration: none;
+}
+
+.anseiosClaros__barraGuiaTexto {
+    padding: 10px;
+    color: #FAF6EE;
+    font-weight: bold;
+}
+
+.anseiosClaros__barraGuiaTexto:hover {
+    filter: brightness(0.85);
+}
+
 
 /* ==========================================================
    SEÇÃO CLARA
