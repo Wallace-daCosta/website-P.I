@@ -193,7 +193,7 @@ const quizzes = {
             alternativaA: "Judas Iscariotes",
             alternativaB: "Judas Tadeu",
             alternativaC: "Saulo Iscariotes",
-            alternativaD: "Pôncio Pilatos",
+            alternativaD: "Bento de Núrsia",
             alternativaCorreta: "alternativaA"
         },
         {

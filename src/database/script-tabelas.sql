@@ -135,7 +135,7 @@ INSERT INTO pergunta (enunciado, ativa, dificuldade, fkQuiz) VALUES
 ('Qual principal Santo de Devoção de Wallace?', 1, 'fácil', 1),
 ('Qual fraternidade Wallace costuma frequentar?', 1, 'fácil', 1),
 ('Há quantos dias consecutivos Wallace reza o terço?', 1, 'fácil', 1),
-('Em que ano Wallace iniciou sua caminha de conversão?', 1, 'fácil', 1),
+('Em que ano Wallace iniciou seu caminho de conversão?', 1, 'fácil', 1),
 ('Qual foi o primeiro contato de Wallace com a Igreja?', 1, 'fácil', 1),
 ('Que tipo de serviço Wallace deseja um dia prestar em uma paróquia?', 1, 'fácil', 1),
 ('Qual a maior dificuldade de Wallace hoje no catolicismo?', 1, 'médio', 1),
