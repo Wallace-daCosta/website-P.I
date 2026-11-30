@@ -86,30 +86,6 @@ CREATE TABLE resposta (
 );
 
 -- =========================================================
--- 3. BLOCO DE MÚSICAS E CONFISSÕES (Lado Esquerdo do DER)
--- =========================================================
-
-CREATE TABLE musicas (
-    idMusicas INT PRIMARY KEY AUTO_INCREMENT,
-    nome VARCHAR(45) NOT NULL,
-    categoria VARCHAR(45) NOT NULL,
-    
-    CONSTRAINT chkCategoria CHECK (categoria IN('secular', 'religiosa'))
-);
-
-CREATE TABLE escuta (
-    idEscuta INT PRIMARY KEY AUTO_INCREMENT,
-    dtEscuta DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
-    fkMusica INT NOT NULL,
-    CONSTRAINT fk_escuta_musica FOREIGN KEY (fkMusica) REFERENCES musicas(idMusicas)
-);
-
-CREATE TABLE confissoes (
-    idConfissoes INT PRIMARY KEY AUTO_INCREMENT,
-    dtConfissao DATE NOT NULL
-);
-
--- =========================================================
 -- INSERTS INICIAIS
 -- =========================================================
 
